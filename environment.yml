@@ -1,0 +1,13 @@
+name: manuscrito-mestre
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+    - streamlit==1.28.0
+    - fpdf2==2.7.4
+    - pandas==2.0.3
+    - pytest==7.4.0
+    - pytest-cov==4.1.0

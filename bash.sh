@@ -1,0 +1,1 @@
+streamlit run app/mvp_diagramacao.py
